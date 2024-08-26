@@ -12,12 +12,12 @@ Prevents creepers from damaging blocks and players when exploding.
 The config for this pack can be found in the `config.yml` file for the plugin.
 
 ```yml
-  # Anti Creeper Grief
-  # Prevents creepers from blowing up, blocks and players do not take damage.
-  anti-creeper-grief:
-    enabled: false
-    do-block-damage: false
-    do-entity-damage: false
+# Anti Creeper Grief
+# Prevents creepers from blowing up, blocks and players do not take damage.
+anti-creeper-grief:
+  enabled: false
+  do-block-damage: false
+  do-entity-damage: false
 ```
 
 ### Options
