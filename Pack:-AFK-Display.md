@@ -14,37 +14,37 @@ AFK Display shows the server when a player goes AFK. Being "AFK" means they have
 The config for this pack can be found in the `config.yml` file for the plugin.
 
 ```yml
-  # AFK Display
-  # Gray out a players name that is not moving for 5 minutes.
-  #
-  # Commands:
-  # /afk (Permission: teakstweaks.command.afk)
-  # /afk uninstall (Permission: teakstweaks.command.afk.uninstall)
-  afk-display:
-    enabled: false
-    # Whether or not to display [AFK] before an AFK players name
-    display-badge: true
-    # Badge to show when afk
-    badge: '<gray>[AFK]'
-    # Color to change the player's name to when they are AFK (or 'none' to not change the color)
-    name-color: 'gray'
-    # How long a player needs to be still before getting AFK'
-    afk-after: 5
-    # How long (in minutes) a player needs to be AFK before they get kicked from the server
-    # Use '-1' to never kick, use '0' to kick immediately, use '60' to kick after 1 hour, etc.
-    kick-after: -1
-    # Message to show when AFK Kicked
-    kick-message: You have been kicked for AFK!
-    # Whether or not users can run '/afk' to mark themselves as AFK
-    allow-afk-command: true
-    # Message settings
-    message:
-      # Whether or not to display the AFK message to the player afk
-      display-to-self: true
-      # Whether or not to display the AFK message to everyone other than the afk player
-      display-to-everyone: false
-      # Whether or not to display the AFK message to Server Console
-      display-to-console: true
+# AFK Display
+# Gray out a players name that is not moving for 5 minutes.
+#
+# Commands:
+# /afk (Permission: teakstweaks.command.afk)
+# /afk uninstall (Permission: teakstweaks.command.afk.uninstall)
+afk-display:
+  enabled: false
+  # Whether or not to display [AFK] before an AFK players name
+  display-badge: true
+  # Badge to show when afk
+  badge: '<gray>[AFK]'
+  # Color to change the player's name to when they are AFK (or 'none' to not change the color)
+  name-color: 'gray'
+  # How long a player needs to be still before getting AFK'
+  afk-after: 5
+  # How long (in minutes) a player needs to be AFK before they get kicked from the server
+  # Use '-1' to never kick, use '0' to kick immediately, use '60' to kick after 1 hour, etc.
+  kick-after: -1
+  # Message to show when AFK Kicked
+  kick-message: You have been kicked for AFK!
+  # Whether or not users can run '/afk' to mark themselves as AFK
+  allow-afk-command: true
+  # Message settings
+  message:
+    # Whether or not to display the AFK message to the player afk
+    display-to-self: true
+    # Whether or not to display the AFK message to everyone other than the afk player
+    display-to-everyone: false
+    # Whether or not to display the AFK message to Server Console
+    display-to-console: true
 ```
 
 ### Options
