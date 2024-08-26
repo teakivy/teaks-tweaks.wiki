@@ -21,7 +21,7 @@ The config for this pack can be found in the `config.yml` file for the plugin.
 # teakstweaks.chat-colors.anvil
 # teakstweaks.chat-colors.signs
 chat-colors:
-enabled: false
+  enabled: false
 ```
 
 ### Options
