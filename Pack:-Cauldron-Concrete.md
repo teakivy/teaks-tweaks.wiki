@@ -15,9 +15,9 @@ The config for this pack can be found in the `config.yml` file for the plugin.
 # Permissions:
 # teakstweaks.cauldron-concrete
 cauldron-concrete:
-enabled: false
-# Whether or not hardening takes a water level from the cauldron
-drops-water-level: true
+  enabled: false
+  # Whether or not hardening takes a water level from the cauldron
+  drops-water-level: true
 ```
 
 ### Options
