@@ -16,9 +16,9 @@ The config for this pack can be found in the `config.yml` file for the plugin.
 # Permissions:
 # teakstweaks.cauldron-mud
 cauldron-mud:
-enabled: false
-# Whether or not converting the mud takes a water level from the cauldron
-drops-water-level: true
+  enabled: false
+  # Whether or not converting the mud takes a water level from the cauldron
+  drops-water-level: true
 ```
 
 ### Options
