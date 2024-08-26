@@ -31,6 +31,11 @@ drops-water-level: true
 - Default - `true`
 - Description - Controls whether hardening takes a water level from the cauldron
 
+## Permissions
+
+`teakstweaks.cauldron-concrete`
+- Default - `true`
+- Description - Controls whether the player can use Cauldron Concrete
 ## Messages
 
 ```json
@@ -43,5 +48,4 @@ drops-water-level: true
 
 `cauldron_concrete.description`  
 - Default - `Right click a cauldron with concrete powder to harden it.`
-
 
