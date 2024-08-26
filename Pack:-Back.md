@@ -37,6 +37,22 @@ back:
 - Default - `0`
 - Description - How long (in seconds) required to wait between uses of the `/back` command
 
+## Linked Commands
+
+- `/back`
+## Permissions
+
+`teakstweaks.command.back`
+- Default - `true`
+- Description - Controls whether the player can use the `/back` command
+
+`teakstweaks.back.death`
+- Default - `true`
+- Description - Controls whether the player can use `/back` to return to their last death location
+
+`teakstweaks.back.teleport`
+- Default - `true`
+- Description - Controls whether the player can use `/back` to return to their last teleport location
 ## Messages
 
 ```json
