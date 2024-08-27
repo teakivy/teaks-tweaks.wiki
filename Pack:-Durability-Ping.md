@@ -116,7 +116,7 @@ durability-ping:
 - Default - `Get notified when you damage an item with 10% less durability.<newline>Fully Customizable per-player with '/duraping config'`
 
 `durability_ping.ping.subtitle.title`  
-- Default - ` ` *(Note: This is purposefully left blank, as the `subtitle` option should has no title)*
+- Default - ` ` *(Note: This is purposefully left blank, as the `subtitle` option has no title)*
 - Placeholders
   - `item_type` - The item.
   - `item_durability` - The current durability of the item.
