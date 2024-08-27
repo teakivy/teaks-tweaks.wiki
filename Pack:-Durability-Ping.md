@@ -116,7 +116,11 @@ durability-ping:
 - Default - `Get notified when you damage an item with 10% less durability.<newline>Fully Customizable per-player with '/duraping config'`
 
 `durability_ping.ping.subtitle.title`  
-- Default - ` `
+- Default - ` ` *(Note: This is purposefully left blank, as the `subtitle` option should has no title)*
+- Placeholders
+  - `item_type` - The item.
+  - `item_durability` - The current durability of the item.
+  - `item_max_durability` - The maximum durability of the item.
 
 `durability_ping.ping.subtitle.subtitle`  
 - Default - `<gold><item_type> <red>durability low!</red> <item_durability> <red>of</red> <item_max_durability> <red>remaining.`
@@ -129,6 +133,8 @@ durability-ping:
 - Default - `<gold><item_type> <red>durability low!`
 - Placeholders
   - `item_type` - The item.
+  - `item_durability` - The current durability of the item.
+  - `item_max_durability` - The maximum durability of the item.
 
 `durability_ping.ping.title.subtitle`  
 - Default - `<gold><item_durability> <red>of</red> <item_max_durability> <red>remaining.`
