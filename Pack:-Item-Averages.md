@@ -35,6 +35,16 @@ item-averages:
 ## Linked Commands
 - `/itemaverages`
 
+## Permissions
+
+`teakstweaks.command.itemaverages`
+- Default - `true`
+- Description - Controls whether the player can use the `/itemaverages` command
+
+`teakstweaks.command.itemaverages.uninstall`
+- Default - `op`
+- Description - Controls whether the player can use the `/itemaverages uninstall` command
+
 ## Messages
 
 ```json
