@@ -17,7 +17,8 @@ The config for this pack can be found in the `config.yml` file for the plugin.
 # Enchantments are kept safely between merging and separating. Burning netherite armored elytra will separate the items.
 #
 # Permissions:
-# teakstweaks.armored-elytra
+# teakstweaks.armored-elytra.create
+# teakstweaks.armored-elytra.separate
 armored-elytra:
   enabled: false
 ```
