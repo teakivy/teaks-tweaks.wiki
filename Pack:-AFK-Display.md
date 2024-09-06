@@ -141,3 +141,12 @@ afk-display:
 - Default - `<gold><player><yellow> is no longer AFK.`
 - Placeholders
   - `player` - The player who is no longer AFK
+
+## Events
+### `AFKStatusChangeEvent`
+- Called when the player goes AFK or is no longer AFK.
+- Methods:
+  - `isAFK()`: `boolean`
+    - `true` if the player is going AFK, `false` if the player is no longer AFK.
+### `AFKKickEvent`
+- Called when the player is kicked for being AFK
