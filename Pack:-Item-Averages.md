@@ -30,6 +30,8 @@ item-averages:
 #### `enabled`
 - Type - `boolean`
 - Default - `false`
+- Description - Controls whether the pack is enabled.
+
 ## Messages
 
 ```json
