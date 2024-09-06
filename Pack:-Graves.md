@@ -18,47 +18,47 @@ Locate your last grave (if locatable is enabled): `/grave locate`
 The config for this pack can be found in the `config.yml` file for the plugin.
 
 ```yml
-  # Graves
-  # When a player dies, a grave is made at their location containing all their items. Right-click the grave to receive your items,
-  # and crouch to make it so only you can pick them up.
-  # Get a grave key to unlock any grave: `/grave key`
-  # Locate your last grave (if locatable is on): `/grave locate` or `/grave`
-  # NOTE: If you are using EssentialsX back command, you must have `register-back-in-listener` set to true in the Essentials config.yml
-  #
-  # Commands:
-  # /grave (Permission: teakstweaks.command.grave)
-  # /grave key (Permission: teakstweaks.command.grave.key)
-  # /grave locate (Permission: teakstweaks.command.grave.locate)
-  # /grave uninstall (Permission: teakstweaks.command.grave.uninstall)
-  graves:
-    enabled: false
-    # Whether or not graves hold the players xp
-    hold-xp: true
-    # Whether or not to hold all xp or just the xp dropped on death
-    keep-all-xp: false
-    # Whether or not it sends a message to the player telling the location of their grave
-    locatable: true
-    # Whether or not all players can take from a players grave
-    allow-robbing: false
-    # Whether or not to allow graves to be placed above the void
-    allow-void-graves: true
-    # Whether or not to allow graves to be generated when a player's inventory is empty
-    allow-empty-graves: true
-    # Whether or not to generate a grave when a player dies in creative mode
-    creative-graves: true
-    # Whether or not creative players will drop their items on death
-    # If allow-empty-graves is false, and this is false, creative players will not generate graves
-    creative-drops: true
-    # Whether or not to allow graves to generate when a player dies in lava
-    generate-in-lava: true
-    # Whether or not an info blob is sent to the console when a grave is created
-    # Includes the grave location, the player who died, and the items in the grave
-    console-info: false
-    # The minimum xp level a player must reach before a grave can be generated
-    # If set to 0, graves will always generate
-    # Example: If level-threshold is 5, and a player dies with 4 levels, the player will drop their items normally
-    # If level-threshold is 5, and a player dies with 5+ levels, the player will generate a grave
-    level-threshold: 0
+# Graves
+# When a player dies, a grave is made at their location containing all their items. Right-click the grave to receive your items,
+# and crouch to make it so only you can pick them up.
+# Get a grave key to unlock any grave: `/grave key`
+# Locate your last grave (if locatable is on): `/grave locate` or `/grave`
+# NOTE: If you are using EssentialsX back command, you must have `register-back-in-listener` set to true in the Essentials config.yml
+#
+# Commands:
+# /grave (Permission: teakstweaks.command.grave)
+# /grave key (Permission: teakstweaks.command.grave.key)
+# /grave locate (Permission: teakstweaks.command.grave.locate)
+# /grave uninstall (Permission: teakstweaks.command.grave.uninstall)
+graves:
+  enabled: false
+  # Whether or not graves hold the players xp
+  hold-xp: true
+  # Whether or not to hold all xp or just the xp dropped on death
+  keep-all-xp: false
+  # Whether or not it sends a message to the player telling the location of their grave
+  locatable: true
+  # Whether or not all players can take from a players grave
+  allow-robbing: false
+  # Whether or not to allow graves to be placed above the void
+  allow-void-graves: true
+  # Whether or not to allow graves to be generated when a player's inventory is empty
+  allow-empty-graves: true
+  # Whether or not to generate a grave when a player dies in creative mode
+  creative-graves: true
+  # Whether or not creative players will drop their items on death
+  # If allow-empty-graves is false, and this is false, creative players will not generate graves
+  creative-drops: true
+  # Whether or not to allow graves to generate when a player dies in lava
+  generate-in-lava: true
+  # Whether or not an info blob is sent to the console when a grave is created
+  # Includes the grave location, the player who died, and the items in the grave
+  console-info: false
+  # The minimum xp level a player must reach before a grave can be generated
+  # If set to 0, graves will always generate
+  # Example: If level-threshold is 5, and a player dies with 4 levels, the player will drop their items normally
+  # If level-threshold is 5, and a player dies with 5+ levels, the player will generate a grave
+  level-threshold: 0
 ```
 
 ### Options
