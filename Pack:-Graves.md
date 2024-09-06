@@ -128,19 +128,19 @@ graves:
 - `/grave`
 ## Permissions
 
-`command.grave`
+`teakstweaks.command.grave`
 - Default - `true`
 - Description - Controls whether the player can use the `/grave` command.
 
-`command.grave.locate`
+`teakstweaks.command.grave.locate`
 - Default - `true`
 - Description - Controls whether the player can use the `/grave locate` command.
 
-`command.grave.key`
+`teakstweaks.command.grave.key`
 - Default - `op`
 - Description - Controls whether the player can use the `/grave key` command.
 
-`command.grave.uninstall`
+`teakstweaks.command.grave.uninstall`
 - Default - `op`
 - Description - Controls whether the player can use the `/grave uninstall` command.
 ## Messages
