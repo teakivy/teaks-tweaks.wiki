@@ -29,6 +29,18 @@ armored-elytra:
 - Default - `false`
 - Description - Controls whether the pack is enabled.
 
+## Permissions
+
+`teakstweaks.armored-elytra.create`
+- Default - `true`
+- Description - Controls whether the player can create an armored elytra
+
+`teakstweaks.armored-elytra.separate`
+- Default - `true`
+- Description - Controls whether the player can separate an armored elytra
+
+## Messages
+
 ## Messages
 
 ```json
