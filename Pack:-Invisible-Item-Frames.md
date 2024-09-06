@@ -26,6 +26,8 @@ invisible-item-frames:
 #### `enabled`
 - Type - `boolean`
 - Default - `false`
+- Description - Controls whether the pack is enabled.
+
 ## Permissions
 
 `teakstweaks.invisible-item-frames`
