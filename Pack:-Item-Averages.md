@@ -32,7 +32,7 @@ item-averages:
 - Default - `false`
 - Description - Controls whether the pack is enabled.
 
-### Linked Commands
+#### Linked Commands
 - `/itemaverages`
 
 ## Messages
