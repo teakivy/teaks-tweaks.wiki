@@ -212,18 +212,18 @@ Drop chances for each mob and mob variant are controllable in the `TeaksTweaks/d
 The config for this pack can be found in the `config.yml` file for the plugin.
 
 ```yml
-  # More Mob Heads
-  # Adds a chance to receive a mob head upon killing it.
-  # Be sure to check the data/mob_heads.json file for more customizability!
-  more-mob-heads:
-    enabled: false
-    # Allow creepers, skeletons, and zombies to drop their heads & skulls
-    use-base-heads: false
-    # Adds an advancement screen that shows all the mob heads you have collected
-    advancements:
-      enabled: true
-      # Whether or not to display the mob head advancements in chat
-      announce-in-chat: true
+# More Mob Heads
+# Adds a chance to receive a mob head upon killing it.
+# Be sure to check the data/mob_heads.json file for more customizability!
+more-mob-heads:
+  enabled: false
+  # Allow creepers, skeletons, and zombies to drop their heads & skulls
+  use-base-heads: false
+  # Adds an advancement screen that shows all the mob heads you have collected
+  advancements:
+    enabled: true
+    # Whether or not to display the mob head advancements in chat
+    announce-in-chat: true
 ```
 
 ### Options
@@ -251,8 +251,8 @@ The config for this pack can be found in the `config.yml` file for the plugin.
 ## Messages
 
 ```json
-  "more_mob_heads.name": "More Mob Heads",
-  "more_mob_heads.description": "Adds a chance to receive a mob's head upon killing it.",
+"more_mob_heads.name": "More Mob Heads",
+"more_mob_heads.description": "Adds a chance to receive a mob's head upon killing it.",
 ```
 
 `more_mob_heads.name`  
@@ -260,6 +260,3 @@ The config for this pack can be found in the `config.yml` file for the plugin.
 
 `more_mob_heads.description`  
 - Default - `Adds a chance to receive a mob's head upon killing it.`
-
-
-
