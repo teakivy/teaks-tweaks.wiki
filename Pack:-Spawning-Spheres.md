@@ -31,19 +31,19 @@ spawning-spheres:
 - `/spawningspheres`
 ## Permissions
 
-`command.spawningspheres`
+`teakstweaks.command.spawningspheres`
 - Default - `true`
 - Description - Controls whether the player can use the `/spawningspheres` command.
 
-`command.spawningspheres.create`
+`teakstweaks.command.spawningspheres.create`
 - Default - `true`
 - Description - Controls whether the player can use the `/spawningspheres create` command.
 
-`command.spawningspheres.remove`
+`teakstweaks.command.spawningspheres.remove`
 - Default - `true`
 - Description - Controls whether the player can use the `/spawningspheres remove` command.
 
-`command.spawningspheres.teleport`
+`teakstweaks.command.spawningspheres.teleport`
 - Default - `true`
 - Description - Controls whether the player can use the `/spawningspheres teleport` command.
 ## Messages
