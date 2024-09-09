@@ -1,7 +1,7 @@
 
 # Pack: Unlock All Recipes (`unlock-all-recipes`)
 
-Unlock all recipes will automatically unlock all recipes as soon as a player joins.
+Unlock All Recipes will automatically unlock all recipes as soon as a player joins.
 
 ***Note:** This pack is **REQUIRED** to use any Crafting Tweak!*
 ## Config
