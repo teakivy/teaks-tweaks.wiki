@@ -3,7 +3,7 @@
 
 Coal to Black Dye allows players to craft Black Dye from Coal.
 ## Config
-The config for this pack can be found in the `config.yml` file for the plugin.
+The config for this crafting tweak can be found in the `config.yml` file for the plugin.
 
 ```yml
 # Coal to Black Dye
