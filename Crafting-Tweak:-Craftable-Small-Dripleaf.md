@@ -1,7 +1,7 @@
 
 # Crafting Tweak: Craftable Small Dripleaf (`craftable-small-dripleaf`)
 
-Craftable Small Dripleaf allows players to craft a Small Dripleaf from a Big Dripleaf
+Craftable Small Dripleaf allows players to craft a Small Dripleaf from a Big Dripleaf.
 ## Config
 The config for this crafting tweak can be found in the `config.yml` file for the plugin.
 
