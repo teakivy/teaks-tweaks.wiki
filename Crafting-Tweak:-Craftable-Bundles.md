@@ -30,12 +30,12 @@ craftable-bundles:
 ## Messages
 
 ```json
-"craftable_bundles_leather.name": "Craftable Bundles (Leather)",
-"craftable_bundles_leather.description": "Allows you to craft Bundles using Leather.",
+"craftable_bundles.name": "Craftable Bundles",
+"craftable_bundles.description": "Allows you to craft the experimental bundle item. (Using 1 Leather and 1 String)",
 ```
 
-### `craftable_bundles_leather.name`
-- Default - `Craftable Bundles (Leather)`
+### `craftable_bundles.name`
+- Default - `Craftable Bundles`
 
-### `craftable_bundles_leather.description`
-- Default - `Allows you to craft Bundles using Leather.`
+### `craftable_bundles.description`
+- Default - `Allows you to craft the experimental bundle item. (Using 1 Leather and 1 String)`
