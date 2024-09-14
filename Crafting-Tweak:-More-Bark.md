@@ -6,9 +6,9 @@ More Bark allows players to craft 4 Wood/Hyphae blocks instead of 3.
 The config for this crafting tweak can be found in the `config.yml` file for the plugin.
 
 ```yml
-# Log Chests
-# Allows you to craft Chests from Logs.
-log-chests:
+# More Bark
+# Craft 4 Bark instead of 3.
+more-bark:
   enabled: false
 ```
 
