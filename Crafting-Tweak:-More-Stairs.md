@@ -1,7 +1,7 @@
 
 # Crafting Tweak: More Stairs (`more-stairs`)
 
-More Sherds allows players to craft 8 stairs instead of 4.
+More Stairs allows players to craft 8 stairs instead of 4.
 ## Config
 The config for this crafting tweak can be found in the `config.yml` file for the plugin.
 
