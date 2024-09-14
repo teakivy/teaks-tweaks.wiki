@@ -3,7 +3,7 @@
 
 Back to Blocks allows players to craft stiars and slabs back to their full block form.
 ## Config
-The config for this pack can be found in the `config.yml` file for the plugin.
+The config for this crafting tweak can be found in the `config.yml` file for the plugin.
 
 ```yml
 # Back to Blocks
