@@ -1,7 +1,7 @@
 
 # Crafting Tweak: More Sherds (`more-sherds`)
 
-More Sherds allows players to craft 2 Pottery Sherds using a Pottery Sherd and a Brick
+More Sherds allows players to craft 2 Pottery Sherds using a Pottery Sherd and a Brick.
 ## Config
 The config for this crafting tweak can be found in the `config.yml` file for the plugin.
 
