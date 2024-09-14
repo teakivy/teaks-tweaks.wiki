@@ -22,7 +22,7 @@ craftable-gravel:
 ## Recipes
 
 ### `teakstweaks:gravel_gravel`
-![teakstweaks:gravel_gravel](https://github.com/user-attachments/assets/2932d4da-0865-49c0-bbee-dad46d1c58bf)
+![teakstweaks:gravel_gravel](https://github.com/user-attachments/assets/dc360b6e-9005-4ae6-b389-695f87efe91e)
 
 ## Messages
 
