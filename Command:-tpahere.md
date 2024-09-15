@@ -11,6 +11,8 @@
 
 `/tpahere <accept | cancel | player> [player]`
 
+*This is a player-only command*
+
 ### Sub Commands
 
 #### `/tpahere <player>`
