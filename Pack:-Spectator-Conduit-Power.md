@@ -35,7 +35,7 @@ spectator-conduit-power:
 - Description - Controls whether players in spectator mode will automatically have conduit power.
 ## Linked Commands
 
-- `/conduitpower`
+- [`/conduitpower`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-conduitpower)
 ## Permissions
 
 `teakstweaks.command.conduitpower`
