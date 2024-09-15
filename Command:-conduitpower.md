@@ -1,10 +1,10 @@
 
 # Command: /conduitpower
 
-`/conduitpower` is the base command for the [Spectator Conduit Power](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Spectator-Conduit-Power:) pack.
+`/conduitpower` is the base command for the [Spectator Conduit Power](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Spectator-Conduit-Power) pack.
 ## Parent Pack
 
-[![spectator_conduit_power](https://github.com/user-attachments/assets/5c24b9ff-10ce-4d83-a789-d677977a028d)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Spectator-Conduit-Power:)
+[![spectator_conduit_power](https://github.com/user-attachments/assets/5c24b9ff-10ce-4d83-a789-d677977a028d)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Spectator-Conduit-Power)
 
 *This command will only be active when it's parent pack is enabled.*
 ## Usage
