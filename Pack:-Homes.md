@@ -46,7 +46,7 @@ homes:
 
 - `/home`
 - `/sethome`
-- `/deletehome`
+- [`/deletehome`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-deletehome)
 
 ## Permissions
 
