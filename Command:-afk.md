@@ -17,11 +17,12 @@
 
 ### Sub Commands
 
-- `/afk`
-  - Used to toggle if the player is AFK. (only when `allow-afk-command` is enabled)
+#### `/afk`
+- Used to toggle if the player is AFK. (only when `allow-afk-command` is enabled)
 
-- `/afk uninstall`
-  - Used to remove the AFK scoreboard team.
+#### `/afk uninstall`
+- Used to remove the AFK scoreboard team.
+
 ## Permissions
 
 `teakstweaks.command.afk`
