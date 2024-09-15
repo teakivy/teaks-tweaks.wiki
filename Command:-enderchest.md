@@ -13,6 +13,10 @@
 
 *This is a player-only command.*
 
+### Aliases
+- `/echest`
+- `/ec`
+
 ### Sub Commands
 
 #### `/enderchest`
