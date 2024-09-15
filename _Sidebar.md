@@ -9,4 +9,5 @@
 
 ---
 [![get_the_plugin](https://github.com/user-attachments/assets/a1a311ac-35ab-4ab0-9226-3fbb3e1246f9)](https://modrinth.com/plugin/teaks-tweaks)
+
 [![support_me](https://github.com/user-attachments/assets/083eda31-5a26-4293-8726-80c58ddd8e84)](https://ko-fi.com/teakivy)
