@@ -125,7 +125,7 @@ graves:
   - **Example:** If `level-threshold` is set to `5`, and a player dies with `4` levels, the player will drop their items normally. If level-threshold is set to `5`, and a player dies with `> 5` levels, the player will generate a grave.
 ## Linked Commands
 
-- `/grave`
+- [`/grave`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-grave)
 ## Permissions
 
 `teakstweaks.command.grave`
