@@ -4,15 +4,15 @@ Quick Commands adds various commands to enhance the gameplay experience.
 
 | Command        | Description                                          |
 |----------------|------------------------------------------------------|
-| /gms           | Runs `/gamemode survival`.                           |
-| /gmc           | Runs `/gamemode creative`.                           |
-| /gma           | Runs `/gamemode adventure`.                          |
-| /gmsp          | Runs `/gamemode spectator`.                          |
-| /message       | Imitates Minecraft's default `/message` command      |
-| /reply         | Quickly reply to whoever last sent you a message.    |
+| [/gms](https://github.com/teakivy/teaks-tweaks/wiki/Command:-gms)           | Runs `/gamemode survival`.                           |
+| [/gmc](https://github.com/teakivy/teaks-tweaks/wiki/Command:-gmc)           | Runs `/gamemode creative`.                           |
+| [/gma](https://github.com/teakivy/teaks-tweaks/wiki/Command:-gma)           | Runs `/gamemode adventure`.                          |
+| [/gmsp](https://github.com/teakivy/teaks-tweaks/wiki/Command:-gmsp)          | Runs `/gamemode spectator`.                          |
+| [/message](https://github.com/teakivy/teaks-tweaks/wiki/Command:-message)       | Imitates Minecraft's default `/message` command      |
+| [/reply](https://github.com/teakivy/teaks-tweaks/wiki/Command:-reply)         | Quickly reply to whoever last sent you a message.    |
 | [/feed](https://github.com/teakivy/teaks-tweaks/wiki/Command:-feed)          | Sets the player's hunger level and saturation to 20. |
-| /heal          | Sets the player's health to max.                     |
-| /fly           | Toggles flight for the player.                        |
+| [/heal](https://github.com/teakivy/teaks-tweaks/wiki/Command:-heal)          | Sets the player's health to max.                     |
+| [/fly](https://github.com/teakivy/teaks-tweaks/wiki/Command:-fly)           | Toggles flight for the player.                        |
 | [/enderchest](https://github.com/teakivy/teaks-tweaks/wiki/Command:-enderchest)    | Opens the player's Ender Chest.                       |
 | [/craftingtable](https://github.com/teakivy/teaks-tweaks/wiki/Command:-craftingtable) | Opens a virtual Crafting Table for the player.       |
 
@@ -136,15 +136,15 @@ quick-commands:
 - Description - Controls whether the `/craftingtable` command is enabled.
 ## Linked Commands
 
-- `/gms`
-- `/gmc`
-- `/gma`
-- `/gmsp`
-- `/reply`
-- `/message`
+- [`/gms`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-gms)
+- [`/gmc`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-gmc)
+- [`/gma`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-gma)
+- [`/gmsp`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-gmsp)
+- [`/reply`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-reply)
+- [`/message`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-message)
 - [`/feed`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-feed)
-- `/heal`
-- `/fly`
+- [`/heal`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-heal)
+- [`/fly`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-fly)
 - [`/enderchest`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-enderchest)
 - [`/craftingtable`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-craftingtable)
 ## Permissions
