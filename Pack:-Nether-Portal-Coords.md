@@ -27,7 +27,7 @@ nether-portal-coords:
 - Description - Controls whether the pack is enabled.
 ## Linked Commands
 
-- `/portal`
+- [`/portal`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-portal)
 ## Permissions
 
 `teakstweaks.command.portal`
