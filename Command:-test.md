@@ -6,6 +6,8 @@
 
 `/test`
 
+*This is a player-only command*
+
 ### Sub Commands
 
 #### `/test`
