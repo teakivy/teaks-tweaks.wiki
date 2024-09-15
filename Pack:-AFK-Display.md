@@ -98,8 +98,7 @@ afk-display:
 
 ## Linked Commands
 
-- `/afk`
-- `/afk uninstall`
+- [`/afk`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-afk)
 ## Permissions
 
 `teakstweaks.command.afk`
