@@ -31,8 +31,8 @@ tpa:
 - Description - Controls whether the pack is enabled.
 ## Linked Commands
 
-- `/tpa`
-- `/tpahere`
+- [`/tpa`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-tpa)
+- [`/tpahere`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-tpahere)
 ## Permissions
 
 `teakstweaks.command.tpa`
