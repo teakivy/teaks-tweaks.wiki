@@ -60,7 +60,7 @@ spectator-alts:
 
 ## Linked Commands
 
-- `/alts`
+- [`/alts`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-alts)
 
 ## Permissions
 
