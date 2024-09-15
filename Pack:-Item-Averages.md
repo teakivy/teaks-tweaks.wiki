@@ -33,7 +33,7 @@ item-averages:
 - Description - Controls whether the pack is enabled.
 
 ## Linked Commands
-- `/itemaverages`
+- [`/itemaverages`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-itemaverages)
 
 ## Permissions
 
