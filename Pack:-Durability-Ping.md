@@ -78,7 +78,7 @@ durability-ping:
   - Description - Controls where pings are shown. *(Options: `hidden`, `subtitle`, `title`, `chat`, or `actionbar`)*
 ## Linked Commands
 
-- `/durabilityping`
+- [`/durabilityping`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-durabilityping)
 ## Permissions
 
 `teakstweaks.durability-ping`
