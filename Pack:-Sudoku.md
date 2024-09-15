@@ -26,6 +26,10 @@ sudoku:
 - Type - `boolean`
 - Default - `false`
 - Description - Controls whether the pack is enabled.
+
+## Linked Commands
+- [/sudoku](https://github.com/teakivy/teaks-tweaks/wiki/Command:-sudoku)
+
 ## Permissions
 
 `teakstweaks.command.sudoku`
