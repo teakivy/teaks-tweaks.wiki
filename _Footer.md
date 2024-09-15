@@ -1,1 +1,1 @@
-Made with ♥️ by [TeakIvy](https://x.com/TeakIvyYT)
+Designed & Developed by [TeakIvy](https://x.com/TeakIvyYT)
