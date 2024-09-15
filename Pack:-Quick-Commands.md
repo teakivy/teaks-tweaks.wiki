@@ -14,7 +14,7 @@ Quick Commands adds various commands to enhance the gameplay experience.
 | /heal          | Sets the player's health to max.                     |
 | /fly           | Toggles flight for the player                        |
 | /enderchest    | Opens the player's Ender Chest                       |
-| /craftingtable | Opens a virtual Crafting Table for the player.       |
+| [/craftingtable](https://github.com/teakivy/teaks-tweaks/wiki/Command:-craftingtable) | Opens a virtual Crafting Table for the player.       |
 
 ## Showcase
 
@@ -146,7 +146,7 @@ quick-commands:
 - `/heal`
 - `/fly`
 - `/enderchest`
-- `/craftingtable`
+- [`/craftingtable`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-craftingtable)
 ## Permissions
 
 `teakstweaks.command.gms`
