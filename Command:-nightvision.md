@@ -11,6 +11,8 @@
 
 `/nightvision`
 
+*This is a player-only command*
+
 ### Aliases
 - `/nv`
 
