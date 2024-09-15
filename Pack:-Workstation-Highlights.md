@@ -26,7 +26,7 @@ workstation-highlights:
 - Description - Controls whether the pack is enabled.
 ## Linked Commands
 
-- `/workstationhighlight`
+- [`/workstationhighlight`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-workstationhighlight)
 ## Permissions
 
 `teakstweaks.command.workstationhighlight`
