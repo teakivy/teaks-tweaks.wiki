@@ -1,7 +1,7 @@
 
 # Command: /afk
 
-`/afk` is the base command for the AFK Display pack.
+`/afk` is the base command for the [AFK Display](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-AFK-Display) pack.
 
 
 ## Parent Pack
