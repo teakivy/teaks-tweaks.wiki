@@ -45,7 +45,7 @@
 "alts.error.whitelisted": "<red>You cannot add a whitelisted player as an alt!",
 "alts.error.already_alt": "<red><alt> is already an alt!",
 "alts.error.not_alt": "<red><alt> is not an alt!",
-"alts.list_alts": "<gold><player><yellow>'s alts",
+"alts.list_alts": "<gold><player><yellow>'s alts:",
 "alts.listed_alt": "<gray> - <yellow><alt>",
 "alts.added_alt": "<green><alt> is now <player>'s alt!",
 "alts.removed_alt": "<green><alt> is no longer <player>'s alt!",
@@ -85,7 +85,7 @@
   - `alt` - The target player.
 
 ### `alts.list_alts`
-- Default - `<gold><player><yellow>'s alts`
+- Default - `<gold><player><yellow>'s alts:`
 - Placeholders
   - `player` - The target player.
 
