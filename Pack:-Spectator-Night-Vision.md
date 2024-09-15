@@ -35,7 +35,7 @@ spectator-night-vision:
 - Description - Controls whether players in spectator mode will automatically have night vision.
 ## Linked Commands
 
-- `/nightvision`
+- [`/nightvision`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-nightvision)
 ## Permissions
 
 `teakstweaks.command.nightvision`
