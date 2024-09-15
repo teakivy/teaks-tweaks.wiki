@@ -13,6 +13,9 @@
 
 *This is a player-only command.*
 
+### Aliases
+- `/r`
+
 ### Sub Commands
 
 #### `/reply`
