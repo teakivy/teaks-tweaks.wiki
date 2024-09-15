@@ -61,6 +61,7 @@ homes:
 `teakstweaks.command.home.delete`
 - Default - `true`
 - Description - Controls whether the player can use the `/home delete` or `/deletehome` command.
+
 ## Messages
 
 ```json
