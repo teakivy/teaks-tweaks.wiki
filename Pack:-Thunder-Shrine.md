@@ -69,7 +69,7 @@ thunder-shrine:
   - Description - Controls whether a message will be broadcasted to all online players when a storm is summoned.
 ## Linked Commands
 
-- `/shrine`
+- [`/shrine`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-shrine)
 ## Permissions
 
 `teakstweaks.thunder-shrine.use`
