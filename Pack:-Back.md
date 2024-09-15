@@ -39,7 +39,7 @@ back:
 
 ## Linked Commands
 
-- `/back`
+- [`/back`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-back)
 ## Permissions
 
 `teakstweaks.command.back`
