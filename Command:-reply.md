@@ -9,7 +9,7 @@
 *This command will only be active when it's parent pack is enabled.*
 ## Usage
 
-`/reply`
+`/reply <message>`
 
 *This is a player-only command.*
 
@@ -18,7 +18,7 @@
 
 ### Sub Commands
 
-#### `/reply`
+#### `/reply <message>`
 - Used to reply to the last person that messages the player.
 ## Permissions
 
