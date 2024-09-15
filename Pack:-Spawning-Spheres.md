@@ -28,7 +28,7 @@ spawning-spheres:
 - Description - Controls whether the pack is enabled.
 ## Linked Commands
 
-- `/spawningspheres`
+- [`/spawningspheres`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-spawningspheres)
 ## Permissions
 
 `teakstweaks.command.spawningspheres`
