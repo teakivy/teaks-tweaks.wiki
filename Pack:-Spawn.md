@@ -41,7 +41,7 @@ spawn:
 - Description - Sets the time required to wait between used of the `/spawn` command (in seconds).
 ## Linked Commands
 
-- `/spawn`
+- [`/spawn`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-spawn)
 ## Permissions
 
 `teakstweaks.command.spawn`
