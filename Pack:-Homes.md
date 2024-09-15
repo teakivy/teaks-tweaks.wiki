@@ -44,8 +44,8 @@ homes:
 - Description - How long (in seconds) required to wait between teleporting to another home.
 ## Linked Commands
 
-- `/home`
-- `/sethome`
+- [`/home`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-home)
+- [`/sethome`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-sethome)
 - [`/deletehome`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-deletehome)
 
 ## Permissions
