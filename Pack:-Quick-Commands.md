@@ -12,8 +12,8 @@ Quick Commands adds various commands to enhance the gameplay experience.
 | /reply         | Quickly reply to whoever last sent you a message.    |
 | /feed          | Sets the player's hunger level and saturation to 20. |
 | /heal          | Sets the player's health to max.                     |
-| /fly           | Toggles flight for the player                        |
-| /enderchest    | Opens the player's Ender Chest                       |
+| /fly           | Toggles flight for the player.                        |
+| [/enderchest](https://github.com/teakivy/teaks-tweaks/wiki/Command:-enderchest)    | Opens the player's Ender Chest.                       |
 | [/craftingtable](https://github.com/teakivy/teaks-tweaks/wiki/Command:-craftingtable) | Opens a virtual Crafting Table for the player.       |
 
 ## Showcase
@@ -145,7 +145,7 @@ quick-commands:
 - `/feed`
 - `/heal`
 - `/fly`
-- `/enderchest`
+- [`/enderchest`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-enderchest)
 - [`/craftingtable`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-craftingtable)
 ## Permissions
 
