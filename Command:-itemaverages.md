@@ -35,7 +35,7 @@
 ```json
 "itemaverages.command_description": "Calculate how many items flow through a source in 2 minutes.",
 "itemaverages.error.tracker_in_use": "<red>A tracker is already in use!",
-"itemaverages.tracker_created": "<yellow>Created a tracker source at XYZ",
+"itemaverages.tracker_created": "<yellow>Created a tracker source at XYZ: <x> <y> <z>",
 "itemaverages.tracker_mass_removed": "<yellow>Removed <count> Tracker Sources!",
 ```
 
@@ -46,7 +46,11 @@
 - Default - `<red>A tracker is already in use!`
 
 ### `itemaverages.tracker_created`
-- Default - `<yellow>Created a tracker source at XYZ`
+- Default - `<yellow>Created a tracker source at XYZ: <x> <y> <z>`
+- Placeholders
+  - `x` - The X coordinate.
+  - `y` - The Y coordinate.
+  - `z` - The Z coordinate.
 
 ### `itemaverages.tracker_mass_removed`
 - Default - `<yellow>Removed <count> Tracker Sources!`
