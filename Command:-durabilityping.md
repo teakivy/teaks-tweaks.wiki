@@ -55,11 +55,11 @@
 "durabilityping.config.ping_for_armor_items.name": "Ping for Armor Items",
 "durabilityping.config.ping_for_armor_items.description": "Inculdes any item with durability in armor slots.",
 "durabilityping.config.ping_with_sound.name": "Ping with Sound",
-"durabilityping.config.display_hidden.name": "Display",
-"durabilityping.config.display_subtitle.name": "Display",
-"durabilityping.config.display_title.name": "Display",
-"durabilityping.config.display_chat.name": "Display",
-"durabilityping.config.display_actionbar.name": "Display",
+"durabilityping.config.display_hidden.name": "Display: Hidden",
+"durabilityping.config.display_subtitle.name": "Display: Subtitle",
+"durabilityping.config.display_title.name": "Display: Title",
+"durabilityping.config.display_chat.name": "Display: Chat",
+"durabilityping.config.display_actionbar.name": "Display: Actionbar",
 ```
 
 ### `durabilityping.command_description`
@@ -102,16 +102,16 @@
 - Default - `Ping with Sound`
 
 ### `durabilityping.config.display_hidden.name`
-- Default - `Display`
+- Default - `Display: Hidden`
 
 ### `durabilityping.config.display_subtitle.name`
-- Default - `Display`
+- Default - `Display: Subtitle`
 
 ### `durabilityping.config.display_title.name`
-- Default - `Display`
+- Default - `Display: Title`
 
 ### `durabilityping.config.display_chat.name`
-- Default - `Display`
+- Default - `Display: Chat`
 
 ### `durabilityping.config.display_actionbar.name`
-- Default - `Display`
+- Default - `Display: Actionbar`
