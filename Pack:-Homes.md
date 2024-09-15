@@ -47,6 +47,7 @@ homes:
 - `/home`
 - `/sethome`
 - `/deletehome`
+
 ## Permissions
 
 `teakstweaks.command.home`
@@ -58,7 +59,7 @@ homes:
 - Description - Controls whether the player can use the `/home set` or `/sethome` command.
 
 `teakstweaks.command.home.delete`
-- Default - `op`
+- Default - `true`
 - Description - Controls whether the player can use the `/home delete` or `/deletehome` command.
 ## Messages
 
