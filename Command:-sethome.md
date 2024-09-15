@@ -1,10 +1,10 @@
 
 # Command: /sethome
 
-`/sethome` is a secondary command for the [Homes](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Homes:) pack.
+`/sethome` is a secondary command for the [Homes](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Homes) pack.
 ## Parent Pack
 
-[![homes](https://github.com/user-attachments/assets/8b5833f5-627a-4984-aecb-915a8890351c)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Homes:)
+[![homes](https://github.com/user-attachments/assets/8b5833f5-627a-4984-aecb-915a8890351c)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Homes)
 
 *This command will only be active when it's parent pack is enabled.*
 ## Usage
