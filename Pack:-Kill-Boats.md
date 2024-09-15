@@ -26,7 +26,7 @@ kill-boats:
 - Description - Controls whether the pack is enabled.
 ## Linked Commands
 
-- `/killboats`
+- [`/killboats`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-killboats)
 ## Permissions
 
 `teakstweaks.command.killboats`
