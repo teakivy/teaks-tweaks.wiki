@@ -13,3 +13,5 @@
 [![view_all_crafting_tweaks](https://github.com/user-attachments/assets/7b5ea8f2-7de3-46a3-8260-1415063ae120)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweaks)
 
 [![view_all_commands](https://github.com/user-attachments/assets/c7352e1e-7414-4768-9ca0-10ead5f03c1f)](https://github.com/teakivy/teaks-tweaks/wiki/Commands)
+
+<br />
