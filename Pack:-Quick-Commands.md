@@ -10,7 +10,7 @@ Quick Commands adds various commands to enhance the gameplay experience.
 | /gmsp          | Runs `/gamemode spectator`.                          |
 | /message       | Imitates Minecraft's default `/message` command      |
 | /reply         | Quickly reply to whoever last sent you a message.    |
-| /feed          | Sets the player's hunger level and saturation to 20. |
+| [/feed](https://github.com/teakivy/teaks-tweaks/wiki/Command:-feed)          | Sets the player's hunger level and saturation to 20. |
 | /heal          | Sets the player's health to max.                     |
 | /fly           | Toggles flight for the player.                        |
 | [/enderchest](https://github.com/teakivy/teaks-tweaks/wiki/Command:-enderchest)    | Opens the player's Ender Chest.                       |
@@ -142,7 +142,7 @@ quick-commands:
 - `/gmsp`
 - `/reply`
 - `/message`
-- `/feed`
+- [`/feed`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-feed)
 - `/heal`
 - `/fly`
 - [`/enderchest`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-enderchest)
