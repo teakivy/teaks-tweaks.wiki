@@ -11,6 +11,8 @@
 
 `/tpa <accept | cancel | player> [player]`
 
+*This is a player-only command*
+
 ### Sub Commands
 
 #### `/tpa <player>`
