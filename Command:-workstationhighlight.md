@@ -11,6 +11,8 @@
 
 `/workstationhighlight [any | profession] [radius]`
 
+*This is a player-only command*
+
 ### Sub Commands
 
 #### `/workstationhighlight`
