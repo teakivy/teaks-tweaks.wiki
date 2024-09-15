@@ -26,7 +26,7 @@ real-time-clock:
 - Description - Controls whether the pack is enabled.
 ## Linked Commands
 
-- `/realtimeclock`
+- [`/realtimeclock`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-realtimeclock)
 ## Permissions
 
 `teakstweaks.command.realtimeclock`
