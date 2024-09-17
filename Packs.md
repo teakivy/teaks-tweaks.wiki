@@ -16,6 +16,8 @@ Some Packs have configurable options, these could be native to Vanilla Tweaks, o
 
 ## Available Packs
 
+### A
+
 [![afk_display](https://github.com/user-attachments/assets/5a821b72-8626-48fd-a6b2-0f433e573b4d)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Afk-display)
 
 [![always_drop](https://github.com/user-attachments/assets/f89c1536-fdcb-4fc9-b2e1-52281376976b)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Always-drop)
@@ -28,9 +30,13 @@ Some Packs have configurable options, these could be native to Vanilla Tweaks, o
 
 [![armored_elytra](https://github.com/user-attachments/assets/4f86a065-1a32-4f86-a71e-d77b7f079f22)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Armored-elytra)
 
+### B
+
 [![back](https://github.com/user-attachments/assets/ba902fc3-85a0-4d74-b805-634cfe997c37)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Back)
 
 [![bat_membranes](https://github.com/user-attachments/assets/2be504cf-7910-4fcc-9f72-6945627c25e1)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Bat-membranes)
+
+### C
 
 [![cauldron_concrete](https://github.com/user-attachments/assets/03a519f9-fb86-445c-9847-fe2011ca7d36)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Cauldron-concrete)
 
@@ -52,6 +58,8 @@ Some Packs have configurable options, these could be native to Vanilla Tweaks, o
 
 [![custom_nether_portals](https://github.com/user-attachments/assets/df2ca455-3315-47b5-887d-ae8e5d6a513a)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Custom-nether-portals)
 
+### D
+
 [![dirt_to_grass](https://github.com/user-attachments/assets/2bf2461e-64ea-4557-9fee-b8d7c4f4b7bb)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Dirt-to-grass)
 
 [![double_shulker_shells](https://github.com/user-attachments/assets/c088ae48-f803-4b84-b77f-95b6536642fc)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Double-shulker-shells)
@@ -60,17 +68,27 @@ Some Packs have configurable options, these could be native to Vanilla Tweaks, o
 
 [![durability_ping](https://github.com/user-attachments/assets/0f009445-ea38-409f-88b3-4ec3c9061ad9)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Durability-ping)
 
+### E
+
 [![elevators](https://github.com/user-attachments/assets/0ca02199-52cd-4ab4-a9fb-d5e93319e310)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Elevators)
+
+### F
 
 [![fast_leaf_decay](https://github.com/user-attachments/assets/73f3df9f-0109-484e-8003-351a59dddf48)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Fast-leaf-decay)
 
 [![fixed_item_frames](https://github.com/user-attachments/assets/6e15ca05-7267-46f4-b2b5-43e1345e4af1)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Fixed-item-frames)
 
+### G
+
 [![graves](https://github.com/user-attachments/assets/5147f90f-1b1b-4b37-9c48-74ea135a558c)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Graves)
+
+### H
 
 [![homes](https://github.com/user-attachments/assets/6164a44c-e8bc-4a3c-94f8-b1e2d789b3b2)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Homes)
 
 [![husk_drops_sand](https://github.com/user-attachments/assets/1ba74eea-68a3-4345-b61d-68c689a7f2e2)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Husk-drops-sand)
+
+### I
 
 [![insta_mine](https://github.com/user-attachments/assets/ec730d7c-5097-484a-be2d-24ad09672cab)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Insta-mine)
 
@@ -78,27 +96,43 @@ Some Packs have configurable options, these could be native to Vanilla Tweaks, o
 
 [![item_averages](https://github.com/user-attachments/assets/386df0a5-40a8-4c9b-b54b-31626e633ca1)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Item-averages)
 
+### K
+
 [![keep_small](https://github.com/user-attachments/assets/cebfb8c7-7d3f-4b12-ac90-d69af5b51c08)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Keep-small)
 
 [![kill_boats](https://github.com/user-attachments/assets/2672da0a-315d-4174-9301-ee0dff750804)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Kill-boats)
+
+### L
 
 [![larger_phantoms](https://github.com/user-attachments/assets/90892039-0c12-4b52-acca-9e2ae15495a6)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Larger-phantoms)
 
 [![lectern_reset](https://github.com/user-attachments/assets/89e827af-0b02-482f-a110-65761a429105)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Lectern-reset)
 
+### M
+
 [![mini_blocks](https://github.com/user-attachments/assets/ae7c8c7d-dfca-45a7-aa93-9b3733513513)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Mini-blocks)
 
 [![more_mob_heads](https://github.com/user-attachments/assets/ee71530c-f204-44c8-a72f-e3f1687a7639)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-More-mob-heads)
 
+### N
+
 [![nether_portal_coords](https://github.com/user-attachments/assets/717ab0ab-1e8a-4193-b9cd-53e3cf4d3fb2)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Nether-portal-coords)
+
+### P
 
 [![player_head_drops](https://github.com/user-attachments/assets/301e485b-9be7-4fb7-a514-1f71e0dd1487)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Player-head-drops)
 
+### Q
+
 [![quick_commands](https://github.com/user-attachments/assets/acf3ea08-c7c8-431e-bddf-0566281526fb)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Quick-commands)
+
+### R
 
 [![real_time_clock](https://github.com/user-attachments/assets/8e8325c3-ef15-4d36-94f0-9aded3ea68c8)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Real-time-clock)
 
 [![rotation_wrench](https://github.com/user-attachments/assets/5d6285d6-5300-4df5-a4c0-37842f4a21cd)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Rotation-wrench)
+
+### S
 
 [![silence_mobs](https://github.com/user-attachments/assets/6b40ffb7-91c1-473f-8ddc-df5c04731102)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Silence-mobs)
 
@@ -118,6 +152,8 @@ Some Packs have configurable options, these could be native to Vanilla Tweaks, o
 
 [![sudoku](https://github.com/user-attachments/assets/d6d77db5-5089-4921-b51f-b6822fa0c22d)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Sudoku)
 
+### T
+
 [![thunder_shrine](https://github.com/user-attachments/assets/bdce4d15-4f22-4bee-a747-f2ddead25443)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Thunder-shrine)
 
 [![tpa](https://github.com/user-attachments/assets/57332ab4-aafb-42af-8529-e4d3da810a75)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Tpa)
@@ -126,17 +162,25 @@ Some Packs have configurable options, these could be native to Vanilla Tweaks, o
 
 [![track_statistics](https://github.com/user-attachments/assets/cac175f9-bf60-4f06-a56d-cec11a1c9673)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Track-statistics)
 
+### U
+
 [![unlock_all_recipes](https://github.com/user-attachments/assets/1f9169c8-ff07-43c4-8d0f-cabc8dc7de40)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Unlock-all-recipes)
 
 [![unsticky_pistons](https://github.com/user-attachments/assets/5c5d8d3b-b9de-4800-8188-6b37cab3e3ec)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Unsticky-pistons)
 
+### V
+
 [![villager_death_messages](https://github.com/user-attachments/assets/9b000795-c4b3-495d-ba88-5e669352478d)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Villager-death-messages)
+
+### W
 
 [![wandering_trader_announcements](https://github.com/user-attachments/assets/ffa122d5-cafa-40c1-9629-95f9bf193a6b)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Wandering-trader-announcements)
 
 [![wandering_trades](https://github.com/user-attachments/assets/d3c61ae1-d43e-4596-89bd-be1350077974)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Wandering-trades)
 
 [![workstation_highlights](https://github.com/user-attachments/assets/322789ba-644b-414e-8e2c-1b6b7331da91)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Workstation-highlights)
+
+### X
 
 [![xp_management](https://github.com/user-attachments/assets/74b2204c-d468-4af4-81ad-7c92ef327a3b)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Xp-management)
 
