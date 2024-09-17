@@ -40,7 +40,7 @@ sudoku:
 ```json
 "sudoku.name": "Sudoku",
 "sudoku.description": "Allow players to commit sudoku.<newline>Command: /sudoku",
-"sudoku.death_message": "<player> committed Sudoku",
+"sudoku.death_message": "<player> played Sudoku",
 ```
 
 `sudoku.name`  
@@ -50,6 +50,6 @@ sudoku:
 - Default - `Allow players to commit sudoku.<newline>Command: /sudoku`
 
 `sudoku.death_message`  
-- Default - `<player> committed Sudoku`
+- Default - `<player> played Sudoku`
 - Placeholders
   - `player` - The player who executed `/sudoku`.
