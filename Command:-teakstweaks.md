@@ -4,7 +4,7 @@
 `/teakstweaks` is a Teak's Tweaks global command.
 ## Usage
 
-`/teakstweaks [info | version | support | update]`
+`/teakstweaks [info | version | support | update | wiki] [packs | craftingtweaks | commands]`
 
 ### Aliases
 - `/tweaks`
@@ -26,6 +26,14 @@
 
 #### `/teakstweaks update`
 - Used to view the link to the Teak's Tweaks Modrinth page.
+
+#### `/teakstweaks wiki`
+- Used to view the link to the Teak's Tweaks Wiki.
+
+#### `/teakstweaks wiki [packs | craftingtweaks | commands]`
+- Used to view the link to the Teak's Tweaks Wiki of either Packs, Crafting Tweaks, or Commands..
+
+
 ## Permissions
 
 `teakstweaks.command.teakstweaks`
