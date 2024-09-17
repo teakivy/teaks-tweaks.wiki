@@ -7,7 +7,7 @@ Rotation Wrench adds a craftable Wrench that allows players to rotate Redstone c
 ## Recipes
 
 #### `teakstweaks:rotation_wrench`
-![image](https://github.com/user-attachments/assets/7a4c9792-4337-4f14-841b-ad33bd1673f1)
+![rotation_wrench](https://github.com/user-attachments/assets/1c15cdb3-62e2-4aec-9ec5-4a43a5e7cc17)
 ## Resource Packs
 
 | [![pack](https://github.com/user-attachments/assets/d8924ced-b2fb-4e82-93a3-aecbf0b8fa46)](https://potrebic.box.com/shared/static/uw4fvii2o8qsjuz6xuant1safwjdnrez.zip)  | [World Specific Resources (Wrench Only)](https://potrebic.box.com/shared/static/uw4fvii2o8qsjuz6xuant1safwjdnrez.zip) |
