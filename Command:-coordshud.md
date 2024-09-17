@@ -6,7 +6,7 @@
 
 ## Parent Pack
 
-[![afk_display](https://github.com/user-attachments/assets/2363684c-5837-4621-8866-b9426fcfb016)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Coords-HUD)
+[![coords_hud](https://github.com/user-attachments/assets/575e937a-95c8-4ec0-b5f2-a2e2b5ec8426)](https://github.com/teakivy/teaks-tweaks/wiki/Pack:-Coords-HUD)
 
 *This command will only be active when it's parent pack is enabled.*
 ## Usage
