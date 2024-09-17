@@ -53,8 +53,6 @@ crafting-tweaks:
     enabled: false
 ```
 
-Some Packs have configurable options, these could be native to Vanilla Tweaks, or added for the plugin, to change these just change the value in the proper config section.
-
 [![view_all_crafting_tweaks](https://github.com/user-attachments/assets/7b5ea8f2-7de3-46a3-8260-1415063ae120)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweaks)
 
 ### Commands
