@@ -4,7 +4,7 @@
 `/teakstweaks` is a Teak's Tweaks global command.
 ## Usage
 
-`/teakstweaks [info | version | support | update | wiki] [packs | craftingtweaks | commands]`
+`/teakstweaks [info | version | support | update | wiki | paste] [packs | craftingtweaks | commands | true | false]`
 
 ### Aliases
 - `/tweaks`
@@ -31,7 +31,10 @@
 - Used to view the link to the Teak's Tweaks Wiki.
 
 #### `/teakstweaks wiki [packs | craftingtweaks | commands]`
-- Used to view the link to the Teak's Tweaks Wiki of either Packs, Crafting Tweaks, or Commands..
+- Used to view the link to the Teak's Tweaks Wiki of either Packs, Crafting Tweaks, or Commands.
+
+#### `/teakstweaks paste [true | false]`
+- Used to upload server information, Teak's Tweaks config, and (optionally) the server log to [PasteBook](https://pastebook.dev) to help with support.
 
 
 ## Permissions
@@ -40,12 +43,16 @@
 - Default - `true`
 - Description - Controls whether the player can use the `/teakstweaks` command.
 
+`teakstweaks.command.teakstweaks.paste`
+- Default - `op`
+- Description - Controls whether the player can use the `/teakstweaks paste` command.
+
 ## Messages
 
 ```json
 "teakstweakscommand.command_description": "Main Command for Teak's Tweaks.",
 "teakstweakscommand.version": "<green>v<version>",
-"teakstweakscommand.support": "<green><discord>",
+"teakstweakscommand.support": "<yellow>For support, join the Discord, and ask in the <gold>#<red>❓</red> | support</gold> channel: <gold><click:open_url:'<discord>'><discord></click></gold><newline>For faster support, run <gold><click:run_command:'/teakstweaks paste true'>/teakstweaks paste</click></gold> and include the link in your message.",
 "teakstweakscommand.update": "<green><url>",
 "teakstweakscommand.info.dashed_line": "<gray>-----------------------------------------------------",
 "teakstweakscommand.info.title": "<gold>Teak's Tweaks <yellow>v<version>",
@@ -54,6 +61,10 @@
 "teakstweakscommand.info.config_generated": "Config Generated: <green><config_generated>",
 "teakstweakscommand.info.dev_mode_enabled": "Dev Mode: <green>Enabled",
 "teakstweakscommand.info.support": "Support Server: <green><discord>",
+"teakstweakscommand.paste.uploading": "<gold>Uploading to PasteBook...",
+"teakstweakscommand.paste.success": "<yellow>Successfully uploaded to PasteBook!<newline><click:copy_to_clipboard:'<url>'><gold>Click here</gold> copy the link to your clipboard.</click><newline><click:open_url:'<url>'><gold>Click here</gold> to open the link in your browser.</click>",
+"teakstweakscommand.paste.error": "<red>Failed to upload to PasteBook!",
+"teakstweakscommand.paste.error.cooldown": "<red>Teak's Tweaks Paste can only be used once every 30 minutes!",
 ```
 
 ### `teakstweakscommand.command_description`
@@ -65,7 +76,7 @@
   - `version` - The Teak's Tweaks version.
 
 ### `teakstweakscommand.support`
-- Default - `<green><discord>`
+- Default - `<yellow>For support, join the Discord, and ask in the <gold>#<red>❓</red> | support</gold> channel: <gold><click:open_url:'<discord>'><discord></click></gold><newline>For faster support, run <gold><click:run_command:'/teakstweaks paste true'>/teakstweaks paste</click></gold> and include the link in your message.`
 - Placeholders
   - `discord` - The Discord URL.
 
@@ -104,3 +115,17 @@
 - Default - `Support Server: <green><discord>`
 - Placeholders
   - `discord` - The Discord URL.
+
+### `teakstweakscommand.paste.uploading`
+- Default - `<gold>Uploading to PasteBook...`
+
+### `teakstweakscommand.paste.success`
+- Default - `<yellow>Successfully uploaded to PasteBook!<newline><click:copy_to_clipboard:'<url>'><gold>Click here</gold> copy the link to your clipboard.</click><newline><click:open_url:'<url>'><gold>Click here</gold> to open the link in your browser.</click>`
+- Placeholders
+  - `url` - The PasteBook URL.
+
+### `teakstweakscommand.paste.error`
+- Default - `<red>Failed to upload to PasteBook!`
+
+### `teakstweakscommand.paste.error.cooldown`
+- Default - `<red>Teak's Tweaks Paste can only be used once every 30 minutes!`
