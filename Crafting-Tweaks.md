@@ -26,9 +26,13 @@ crafting-tweaks:
 
 [![coal_to_black_dye](https://github.com/user-attachments/assets/b07cc94d-9b34-4e47-a67b-52145bbf1a51)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Coal-to-black-dye)
 
+[![copper_powered_rails](https://github.com/user-attachments/assets/65e42a23-6abd-4638-9d92-a8eca79b704c)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Copper-Powered-Rails)
+
 [![craftable_blackstone](https://github.com/user-attachments/assets/6026d852-3eae-4ca7-9ffd-5151535d96b7)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Craftable-blackstone)
 
 [![craftable_bundles](https://github.com/user-attachments/assets/6e1085d5-d70e-450e-a71c-64286b49c806)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Craftable-bundles)
+
+[![craftable_chainmail](https://github.com/user-attachments/assets/488271ab-fbb0-4d4d-a0d4-2c868cc1c7cd)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Craftable-Chainmail)
 
 [![craftable_coral_blocks_2x2](https://github.com/user-attachments/assets/af8c8015-05e3-4632-a747-6021184493b5)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Craftable-coral-blocks-2x2)
 
@@ -43,6 +47,8 @@ crafting-tweaks:
 [![craftable_horse_armor](https://github.com/user-attachments/assets/52a719f7-0548-46c3-bd99-3dd10fa6fa16)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Craftable-horse-armor)
 
 [![craftable_name_tags](https://github.com/user-attachments/assets/e596f319-bf5f-451a-b551-3595d9b5e40a)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Craftable-name-tags)
+
+[![craftable_saddles](https://github.com/user-attachments/assets/c9cb0e7d-e861-481b-a2a0-7675236002cc)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Craftable-Saddles)
 
 [![craftable_small_dripleaf](https://github.com/user-attachments/assets/58ad5f9a-6a9f-4909-8b8a-5d264cbb9a68)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-Craftable-small-dripleaf)
 
@@ -63,6 +69,10 @@ crafting-tweaks:
 [![more_bark](https://github.com/user-attachments/assets/3032cf36-3543-4826-a84a-d03b5f225a72)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-More-bark)
 
 [![more_bricks](https://github.com/user-attachments/assets/416361da-dacc-4571-b84b-b2993c3e8028)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-More-bricks)
+
+[![more_copper_trapdoors](https://github.com/user-attachments/assets/54ef2daa-926a-4b18-8b8e-9a7f7f443c38)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-More-Copper-Trapdoors)
+
+[![more_iron_trapdoors](https://github.com/user-attachments/assets/2b2b5c3f-a6a0-42ee-a95b-9235fc5ff8ee)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-More-Iron-Trapdoors)
 
 [![more_packed_mud](https://github.com/user-attachments/assets/6d886125-2447-48b8-8dc8-a1d72e38337a)](https://github.com/teakivy/teaks-tweaks/wiki/Crafting-Tweak:-More-packed-mud)
 
