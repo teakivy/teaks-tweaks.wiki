@@ -158,7 +158,7 @@
 - Placeholders
   - `amount` - The amount given.
   - `item` - The name of the item.
-  - `player` - The name of the player, or [`teakstweakscommand.give.all_players`](teakstweakscommand.give.all_players)
+  - `player` - The name of the player, or [`teakstweakscommand.give.all_players`](https://github.com/teakivy/teaks-tweaks/wiki/Command:-teakstweaks#teakstweakscommandgiveall_players)
 
 ### `teakstweakscommand.give.all_players`
 - Default - `everyone`
