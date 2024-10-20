@@ -4,7 +4,7 @@
 `/teakstweaks` is a Teak's Tweaks global command.
 ## Usage
 
-`/teakstweaks [info | version | support | update | wiki | paste] [packs | craftingtweaks | commands | true | false]`
+`/teakstweaks [info | version | support | update | wiki | paste | give] [packs | craftingtweaks | commands | true | false | <player> | @a | @s | @r] [item] [amount]`
 
 ### Aliases
 - `/tweaks`
@@ -36,6 +36,9 @@
 #### `/teakstweaks paste [true | false]`
 - Used to upload server information, Teak's Tweaks config, and (optionally) the server log to [PasteBook](https://pastebook.dev) to help with support.
 
+#### `/teakstweaks give <player | @s | @a | @r> <item> [amount]`
+- Used to give players custom Teak's Tweaks items including Rotation Wrench, Grave Key, Mini Blocks, and Mob Heads.
+
 
 ## Permissions
 
@@ -46,6 +49,10 @@
 `teakstweaks.command.teakstweaks.paste`
 - Default - `op`
 - Description - Controls whether the player can use the `/teakstweaks paste` command.
+
+`teakstweaks.command.teakstweaks.give`
+- Default - `op`
+- Description - Controls whether the player can use the `/teakstweaks give` command.
 
 ## Messages
 
@@ -65,6 +72,11 @@
 "teakstweakscommand.paste.success": "<yellow>Successfully uploaded to PasteBook!<newline><click:copy_to_clipboard:'<url>'><gold>Click here</gold> copy the link to your clipboard.</click><newline><click:open_url:'<url>'><gold>Click here</gold> to open the link in your browser.</click>",
 "teakstweakscommand.paste.error": "<red>Failed to upload to PasteBook!",
 "teakstweakscommand.paste.error.cooldown": "<red>Teak's Tweaks Paste can only be used once every 30 minutes!",
+"teakstweakscommand.give.unknown_item": "<red>Unknown item '<item>'.",
+"teakstweakscommand.give.error.amount.lt_1": "<red>Integer must not be less than 1.",
+"teakstweakscommand.give.error.amount.gt_6400": "<red>Integer must not be greater than 6400.",
+"teakstweakscommand.give.success": "<yellow>Gave <gold><amount></gold> [<gold><item></gold>] to <gold><player></gold>.",
+"teakstweakscommand.give.all_players": "everyone",
 ```
 
 ### `teakstweakscommand.command_description`
@@ -129,3 +141,24 @@
 
 ### `teakstweakscommand.paste.error.cooldown`
 - Default - `<red>Teak's Tweaks Paste can only be used once every 30 minutes!`
+
+### `teakstweakscommand.give.unknown_item`
+- Default - `<red>Unknown item '<item>'.`
+- Placeholders
+  - `item` - The name of the item.
+
+### `teakstweakscommand.give.error.amount.lt_1`
+- Default - `<red>Integer must not be less than 1.`
+
+### `teakstweakscommand.give.error.amount.gt_6400`
+- Default - `<red>Integer must not be greater than 6400.`
+
+### `teakstweakscommand.give.success`
+- Default - `<yellow>Gave <gold><amount></gold> [<gold><item></gold>] to <gold><player></gold>.`
+- Placeholders
+  - `amount` - The amount given.
+  - `item` - The name of the item.
+  - `player` - The name of the player, or `teakstweakscommand.give.all_players`
+
+### `teakstweakscommand.give.all_players`
+- Default - `everyone`
